@@ -1,0 +1,18 @@
+# Local configuration and credentials.Ignore these local config.
+.env
+.env.*
+!.env.example
+
+# Project-local Python environment and generated caches.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Generated local databases, search indexes and logs belong here.
+/runtime/
+
+# macOS Finder metadata.
+.DS_Store
