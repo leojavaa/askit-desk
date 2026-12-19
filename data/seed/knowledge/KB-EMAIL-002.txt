@@ -1,0 +1,7 @@
+Work mailbox storage quota is full
+
+When the mail service reports that your mailbox quota is full, open mailbox storage settings and identify the folders using the most space.
+
+Move eligible messages into the approved work archive according to your retention policy. Check the storage meter again after synchronization.
+
+If the meter remains full or you have no approved archive, request help with your mailbox quota. Include the reported usage and the displayed limit.

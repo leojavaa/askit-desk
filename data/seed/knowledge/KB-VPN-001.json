@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-VPN-001",
+  "title": "VPN connectivity: cannot connect or connection drops",
+  "service": "vpn",
+  "version": 2,
+  "source_ref": "data/seed/knowledge/KB-VPN-001.json",
+  "body": "Check the VPN client status to see whether it fails to connect or connects and later drops. Check whether the laptop is connected to Wi-Fi and whether an ordinary public webpage loads. If internet access is down, restore that connection before retrying the VPN. If public sites work but the VPN never connects, try the existing company VPN profile once and note any sign-in error. If the VPN connects and then drops while public sites still work, reconnect using the existing profile and retry the same internal resource. If the issue continues, report the connection status, time of the problem and any error code shown."
+}

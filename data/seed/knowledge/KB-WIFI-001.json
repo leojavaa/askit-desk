@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-WIFI-001",
+  "title": "Connected to office Wi-Fi but webpages will not load",
+  "service": "wifi",
+  "version": 1,
+  "source_ref": "data/seed/knowledge/KB-WIFI-001.json",
+  "body": "Check the network name against the employee Wi-Fi name in your office onboarding guide. If you joined the guest network, switch to the employee network. Open a familiar public webpage, then try the internal page you need. If public pages load and only the internal page fails, report which internal service is affected. If neither loads, turn Wi-Fi off and on once and retry. If access still fails, include the office location, network name and time in your support request."
+}

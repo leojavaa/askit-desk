@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-EMAIL-001",
+  "title": "A sent message is still in the Outbox",
+  "service": "email",
+  "version": 1,
+  "source_ref": "data/seed/knowledge/KB-EMAIL-001.json",
+  "body": "Open the Outbox and check whether the message is still waiting there. First confirm the laptop can load a webpage and the mail app is online. Then use the mail app’s send-and-receive command once. Check Sent Items and the Outbox before sending another copy. If the message stays queued, note the error shown and whether other outgoing messages are also queued. Give support those details and the approximate send time. Keep the message body and attachments private."
+}

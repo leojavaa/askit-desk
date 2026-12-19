@@ -1,0 +1,21 @@
+employee_id,display_name,department,active
+EMP001,Demo Employee,IT,1
+EMP002,Ananya Rao,Finance,1
+EMP003,Kabir Sen,Engineering,1
+EMP004,Maya Thomas,Human Resources,1
+EMP005,Dev Shah,Operations,1
+EMP006,Neha Bose,Procurement,1
+EMP007,Arjun Nair,Engineering,1
+EMP008,Farah Khan,Finance,1
+EMP009,Meera Roy,Customer Support,1
+EMP010,Vikram Joshi,IT,1
+EMP011,Tara Menon,Marketing,1
+EMP012,Rohan Das,Sales,1
+EMP013,Aditi Kulkarni,Legal,1
+EMP014,Nikhil Sethi,Operations,1
+EMP015,Leena Patel,Human Resources,1
+EMP016,Imran Ali,Engineering,1
+EMP017,Kavya Iyer,Finance,1
+EMP018,Anish Verma,IT,1
+EMP019,Zoya Malik,Customer Support,1
+EMP020,Manav Saha,Procurement,1

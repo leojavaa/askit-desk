@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-LAPTOP-001",
+  "title": "External monitor shows No Signal on a work laptop",
+  "service": "laptop",
+  "version": 1,
+  "source_ref": "data/seed/knowledge/KB-LAPTOP-001.json",
+  "body": "Check that the monitor has power and that its selected input matches the port used by the display cable. Reseat the cable at both ends, then open the laptop’s display settings to see whether it detects the monitor. If you use a dock and the laptop has a compatible display port, try connecting the same monitor directly. If the direct connection works, tell support that the failure occurs through the dock. If both connections fail, include the monitor model, cable type and what the display settings showed."
+}

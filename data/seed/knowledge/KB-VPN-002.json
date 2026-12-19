@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-VPN-002",
+  "title": "How to reset your VPN password",
+  "service": "vpn",
+  "version": 1,
+  "source_ref": "data/seed/knowledge/KB-VPN-002.json",
+  "body": "The company VPN uses your work account password. Open the company sign-in page from your saved work bookmark and select Forgot password. Complete identity verification on that page and set a new work account password. Reconnect using the existing company VPN profile and enter the new password when prompted. If you cannot complete verification, contact the help desk using your onboarding guide. Keep passwords and verification codes out of support chats and tickets."
+}

@@ -1,0 +1,7 @@
+Authenticator codes are rejected after travel
+
+If your time-based authenticator codes stopped working after travel, check that the phone uses automatic date and time. Compare the displayed time with a trusted clock.
+
+Choose the correct work account in the authenticator, then wait for a fresh code and enter it once in the normal sign-in window.
+
+If sign-in still fails, contact the support desk with the time of the attempt and the error message. Keep verification codes and recovery codes private.

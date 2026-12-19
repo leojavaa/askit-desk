@@ -1,0 +1,8 @@
+{
+  "article_id": "KB-ACCOUNT-001",
+  "title": "Work account shows a locked-account message",
+  "service": "account",
+  "version": 1,
+  "source_ref": "data/seed/knowledge/KB-ACCOUNT-001.json",
+  "body": "Use this article when the sign-in screen explicitly says the account is locked. Stop retrying the password. Open the account recovery page from your saved company sign-in bookmark and follow the identity verification prompts there. If recovery is unavailable or the page directs you to support, use the help-desk contact in your onboarding guide. Report the wording of the lock message and the time you saw it. Enter passwords and verification codes only in the company sign-in flow."
+}

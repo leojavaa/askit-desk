@@ -1,0 +1,19 @@
+["KB-LAPTOP-002.pdf"]
+title = "Laptop microphone is silent in meetings"
+service = "laptop"
+version = 1
+
+["KB-WIFI-002.pdf"]
+title = "Guest Wi-Fi sign-in page does not open"
+service = "wifi"
+version = 1
+
+["KB-ACCOUNT-002.txt"]
+title = "Authenticator codes are rejected after travel"
+service = "account"
+version = 1
+
+["KB-EMAIL-002.txt"]
+title = "Work mailbox storage quota is full"
+service = "email"
+version = 1

@@ -1,0 +1,15 @@
+pydantic==2.14.4
+prometheus-client==0.26.0
+opentelemetry-api==1.45.3
+opentelemetry-sdk==1.45.3
+opentelemetry-exporter-otlp-proto-http==1.45.3
+chromadb==1.5.9
+# Chroma 1.5.9 uses the pre-1.0 tokenizer truncation API.
+tokenizers==0.23.3
+python-dotenv==1.2.4
+langchain-core==1.9.1
+langgraph==1.1.0
+langgraph-checkpoint-sqlite==3.0.0
+httpx==0.29.0
+streamlit==1.68.0
+pypdf==7.3.1
